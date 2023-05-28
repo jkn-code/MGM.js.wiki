@@ -5,7 +5,7 @@ Mini Game Maker
 Библиотека для помощи в создании игр на `javascript`.
 ______
 
-Игры сделанные с помощью MGM.js
+Игры сделанные с помощью MGM.js:
 
 [Ветви](https://yandex.ru/games/app/202161?lang=ru) 
 
