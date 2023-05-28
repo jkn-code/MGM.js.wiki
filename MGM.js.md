@@ -10,3 +10,8 @@ Mini Game Maker
 - `Инструкция` - в процессе (50%).
 - `Примеры` - в разработке (5%).
 
+____
+
+Donate : [Yoomoney](https://yoomoney.ru/to/410018410401723)
+
+Discord : [Discord](https://discord.gg/mzmgJqH6Vj)
