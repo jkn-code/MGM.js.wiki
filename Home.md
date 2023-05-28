@@ -8,9 +8,7 @@ Mini Game Maker
 
 [Ветви](https://yandex.ru/games/app/202161?lang=ru) 
 
-[Гнёзда](https://yandex.ru/games/app/221959?lang=ru)
-
-[Nests](https://innercat.itch.io/nests)
+[Гнёзда](https://yandex.ru/games/app/221959?lang=ru) | [Nests](https://innercat.itch.io/nests)
 
 [Ловчий](https://yandex.ru/games/app/222978?lang=ru)
 
